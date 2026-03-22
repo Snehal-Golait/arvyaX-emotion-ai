@@ -1,0 +1,121 @@
+id,predicted_state,predicted_intensity,confidence,uncertain_flag,what_to_do,when_to_do,message
+10001,focused,3.0,0.2601693892031257,1,sleep,tonight,You're in a great state to focus. Consider starting a deep work session now.
+10002,restless,4.0,0.10903151199798344,1,rest,later_today,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10003,focused,4.0,0.23545715385427868,1,sleep,tonight,You're in a great state to focus. Consider starting a deep work session now.
+10004,focused,3.0,0.465324521813675,1,rest,later_today,You're in a great state to focus. Consider starting a deep work session now.
+10005,calm,3.0,0.04378546462076183,1,rest,later_today,You seem balanced. This is a good time for light planning or reflection.
+10006,mixed,4.0,0.10937690863272997,1,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10007,restless,4.0,0.3610493880785369,1,sleep,tonight,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10008,overwhelmed,3.0,0.10400317046147789,1,rest,later_today,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10009,restless,4.0,0.25516058697040256,1,breathing,now,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10010,overwhelmed,4.0,0.08301951646867223,1,sleep,tonight,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10011,overwhelmed,3.0,0.24898575885567575,1,rest,later_today,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10012,focused,3.0,0.04809766677613103,1,rest,later_today,You're in a great state to focus. Consider starting a deep work session now.
+10013,mixed,2.0,0.14633847050745818,1,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10014,focused,3.0,0.3548511466080779,1,rest,later_today,You're in a great state to focus. Consider starting a deep work session now.
+10015,calm,4.0,0.08104204589886799,1,light_planning,later_today,You seem balanced. This is a good time for light planning or reflection.
+10016,neutral,4.0,0.20903577259011163,1,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10017,mixed,4.0,0.6077968546899635,0,rest,later_today,Take a moment to pause and choose a gentle next step.
+10018,mixed,3.0,0.7623895183054118,0,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10019,focused,3.0,0.1173673043134128,1,light_planning,later_today,You're in a great state to focus. Consider starting a deep work session now.
+10020,calm,4.0,0.46655261825370187,1,sleep,tonight,You seem balanced. This is a good time for light planning or reflection.
+10021,overwhelmed,3.0,0.04146824469156707,1,sleep,tonight,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10022,calm,3.0,0.5380018905199215,0,light_planning,later_today,You seem balanced. This is a good time for light planning or reflection.
+10023,neutral,3.0,0.5097660451003418,0,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10024,neutral,3.0,0.15832366257220054,1,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10025,calm,2.0,0.05371147240530316,1,rest,later_today,You seem balanced. This is a good time for light planning or reflection.
+10026,overwhelmed,3.0,0.4906680316009797,1,rest,later_today,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10027,mixed,4.0,0.35247480303225076,1,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10028,mixed,3.0,0.3696314301850382,1,rest,later_today,Take a moment to pause and choose a gentle next step.
+10029,overwhelmed,3.0,0.30865377979844255,1,light_planning,later_today,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10030,calm,2.0,0.17820984772846526,1,sleep,tonight,You seem balanced. This is a good time for light planning or reflection.
+10031,focused,3.0,0.5663300899854009,0,rest,later_today,You're in a great state to focus. Consider starting a deep work session now.
+10032,restless,3.0,0.08180584954408121,1,journaling,within_15_min,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10033,overwhelmed,2.0,0.5858835023339882,0,rest,later_today,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10034,neutral,3.0,0.19072482970391647,1,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10035,focused,3.0,0.5131359059045479,0,light_planning,later_today,You're in a great state to focus. Consider starting a deep work session now.
+10036,restless,4.0,0.09503781808050837,1,rest,later_today,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10037,mixed,2.0,0.06632515862255728,1,rest,later_today,Take a moment to pause and choose a gentle next step.
+10038,focused,3.0,0.08522447114633469,1,sleep,tonight,You're in a great state to focus. Consider starting a deep work session now.
+10039,mixed,3.0,0.3818714662416779,1,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10040,mixed,4.0,0.44652526147167226,1,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10041,overwhelmed,3.0,0.12481659001149448,1,light_planning,later_today,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10042,neutral,3.0,0.11382472286300027,1,rest,later_today,Take a moment to pause and choose a gentle next step.
+10043,calm,4.0,0.5903518293445544,0,light_planning,later_today,You seem balanced. This is a good time for light planning or reflection.
+10044,calm,2.0,0.254031465013966,1,light_planning,later_today,You seem balanced. This is a good time for light planning or reflection.
+10045,restless,4.0,0.1484953106403336,1,rest,later_today,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10046,focused,3.0,0.497760443290279,1,sleep,tonight,You're in a great state to focus. Consider starting a deep work session now.
+10047,focused,4.0,0.19682199161423686,1,light_planning,later_today,You're in a great state to focus. Consider starting a deep work session now.
+10048,calm,3.0,0.17584702447870093,1,light_planning,later_today,You seem balanced. This is a good time for light planning or reflection.
+10049,restless,3.0,0.13334348238966842,1,sleep,tonight,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10050,restless,3.0,0.08728341613364998,1,journaling,within_15_min,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10051,calm,2.0,0.29779553235587686,1,light_planning,later_today,You seem balanced. This is a good time for light planning or reflection.
+10052,calm,3.0,0.19320893420952168,1,light_planning,later_today,You seem balanced. This is a good time for light planning or reflection.
+10053,calm,3.0,0.4577986602783931,1,rest,later_today,You seem balanced. This is a good time for light planning or reflection.
+10054,overwhelmed,3.0,0.23618934628022203,1,light_planning,later_today,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10055,mixed,4.0,0.7163587128097609,0,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10056,focused,3.0,0.30444465630313533,1,sleep,tonight,You're in a great state to focus. Consider starting a deep work session now.
+10057,overwhelmed,3.0,0.30484774401803605,1,rest,later_today,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10058,overwhelmed,3.0,0.40215063327563816,1,light_planning,later_today,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10059,mixed,3.0,0.09083195122668208,1,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10060,neutral,3.0,0.054487166285273725,1,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10061,calm,4.0,0.21126781789126192,1,light_planning,later_today,You seem balanced. This is a good time for light planning or reflection.
+10062,calm,4.0,0.06131156998305165,1,light_planning,later_today,You seem balanced. This is a good time for light planning or reflection.
+10063,restless,4.0,0.1432294887096056,1,rest,later_today,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10064,neutral,2.0,0.6360581110574022,0,rest,later_today,Take a moment to pause and choose a gentle next step.
+10065,neutral,4.0,0.6761003334318512,0,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10066,restless,3.0,0.3840799893699929,1,sleep,tonight,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10067,restless,3.0,0.37010143974745735,1,sleep,tonight,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10068,overwhelmed,3.0,0.2846568091498608,1,light_planning,later_today,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10069,neutral,3.0,0.6420517145787763,0,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10070,restless,2.0,0.1230872324581439,1,sleep,tonight,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10071,mixed,3.0,0.19976622471258998,1,rest,later_today,Take a moment to pause and choose a gentle next step.
+10072,neutral,3.0,0.11035769678489527,1,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10073,focused,3.0,0.08202238893678349,1,sleep,tonight,You're in a great state to focus. Consider starting a deep work session now.
+10074,mixed,3.0,0.7149244010735398,0,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10075,restless,3.0,0.1786790565430053,1,rest,later_today,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10076,mixed,3.0,0.7304378113644757,0,rest,later_today,Take a moment to pause and choose a gentle next step.
+10077,neutral,3.0,0.6804308230779562,0,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10078,restless,3.0,0.23118047254905005,1,rest,later_today,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10079,restless,4.0,0.11650623801921389,1,sleep,tonight,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10080,calm,3.0,0.19903423334929093,1,light_planning,later_today,You seem balanced. This is a good time for light planning or reflection.
+10081,restless,3.0,0.18599653074805567,1,sleep,tonight,You might be feeling unsettled. A quick journaling session could help bring clarity.
+10082,neutral,3.0,0.20404336626330455,1,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10083,neutral,3.0,0.06552639643517388,1,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10084,overwhelmed,3.0,0.20088081426483684,1,rest,later_today,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10085,calm,2.0,0.1820164302737023,1,sleep,tonight,You seem balanced. This is a good time for light planning or reflection.
+10086,neutral,3.0,0.3610844539984128,1,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10087,mixed,3.0,0.6558094684913609,0,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10088,neutral,3.0,0.21436118426737683,1,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10089,calm,3.0,0.1612872810368602,1,sleep,tonight,You seem balanced. This is a good time for light planning or reflection.
+10090,mixed,4.0,0.135798513413526,1,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10091,neutral,3.0,0.6401317900735879,0,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10092,overwhelmed,3.0,0.23248505312921486,1,rest,later_today,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10093,mixed,3.0,0.18825304178846625,1,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10094,focused,4.0,0.20005046250523162,1,rest,later_today,You're in a great state to focus. Consider starting a deep work session now.
+10095,overwhelmed,4.0,0.06452006803474497,1,sleep,tonight,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10096,calm,3.0,0.4767372854294233,1,rest,later_today,You seem balanced. This is a good time for light planning or reflection.
+10097,mixed,3.0,0.20999120169493446,1,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10098,overwhelmed,3.0,0.24758541152107993,1,sleep,tonight,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10099,mixed,3.0,0.3134258587639007,1,rest,later_today,Take a moment to pause and choose a gentle next step.
+10100,mixed,3.0,0.3661911825389311,1,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10101,focused,3.0,0.025223256452303833,1,sleep,tonight,You're in a great state to focus. Consider starting a deep work session now.
+10102,overwhelmed,3.0,0.38818314708303836,1,sleep,tonight,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10103,calm,4.0,0.1648820323450162,1,rest,later_today,You seem balanced. This is a good time for light planning or reflection.
+10104,mixed,3.0,0.2633377553790277,1,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10105,calm,3.0,0.05214767606591908,1,rest,later_today,You seem balanced. This is a good time for light planning or reflection.
+10106,neutral,3.0,0.1541572587038864,1,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10107,focused,2.0,0.31566890782236856,1,rest,later_today,You're in a great state to focus. Consider starting a deep work session now.
+10108,mixed,3.0,0.3061975606361983,1,rest,later_today,Take a moment to pause and choose a gentle next step.
+10109,mixed,3.0,0.018039934778174116,1,light_planning,later_today,Take a moment to pause and choose a gentle next step.
+10110,mixed,2.0,0.05417930177883479,1,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10111,mixed,4.0,0.48743875265308423,1,rest,later_today,Take a moment to pause and choose a gentle next step.
+10112,mixed,2.0,0.6115556625607805,0,rest,later_today,Take a moment to pause and choose a gentle next step.
+10113,calm,3.0,0.5318894199506636,0,rest,later_today,You seem balanced. This is a good time for light planning or reflection.
+10114,calm,3.0,0.05988939670722038,1,rest,later_today,You seem balanced. This is a good time for light planning or reflection.
+10115,calm,3.0,0.29739330572380573,1,light_planning,later_today,You seem balanced. This is a good time for light planning or reflection.
+10116,overwhelmed,2.0,0.42239823352173833,1,sleep,tonight,Things might feel heavy right now. Try grounding yourself with slow breathing.
+10117,neutral,4.0,0.13528134564475458,1,rest,later_today,Take a moment to pause and choose a gentle next step.
+10118,focused,3.0,0.05995165287434412,1,light_planning,later_today,You're in a great state to focus. Consider starting a deep work session now.
+10119,mixed,3.0,0.2440027717014419,1,sleep,tonight,Take a moment to pause and choose a gentle next step.
+10120,restless,3.0,0.10124679042145313,1,journaling,within_15_min,You might be feeling unsettled. A quick journaling session could help bring clarity.
