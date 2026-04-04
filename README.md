@@ -149,5 +149,5 @@ message
 - Use transformer-based embeddings (BERT)
 - Improve decision engine with RL
 - Better handling of ambiguous text
-- Personalization based on user history
+
 
